@@ -1,5 +1,6 @@
 {
  "settings": {
+  "calibration_accel": 5000.0,
   "calibration_max_speed": 500.0,
   "calibration_speeds": [
    20.0,
@@ -34,7 +35,8 @@
    204.0,
    247.0,
    300.0
-  ]
+  ],
+  "vibration_test": "wobblescope"
  },
  "version": 1
 }
